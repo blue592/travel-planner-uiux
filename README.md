@@ -2,14 +2,14 @@
 
 초대코드로 여행에 참여한 친구들이 공주에 가는 날, 몇 시에 어디서 만나기로 했는지 찾아보는 모바일 여행 플래너입니다. 홈에서 여행을 고르면 첫날의 약속이 시간순으로 보이고, 일정을 누르면 장소와 동행자의 메모를 읽을 수 있습니다.
 
-[최종 Figma 디자인](https://www.figma.com/design/HK50rd640kTB1iIvAElPIe/?node-id=0-1) · [결과물제출 안내](결과물제출/README.md) · [작업 로그](작업로그.md)
+[최종 Figma 디자인](https://www.figma.com/design/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [프로토타입 실행](https://www.figma.com/proto/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [결과물제출 안내](결과물제출/README.md) · [작업 로그](작업로그.md)
 
 | 항목 | 내용 |
 |---|---|
 | 프로젝트명 | **어디갈까** |
 | 서비스 한 줄 소개 | 함께 짜는 여행 플래너 |
 | 과제 | 본과정 미션 4-1 · 세미나 A (AI 기반 UI/UX 디자인 시안 제작) |
-| Figma 프로젝트 링크 | [최종 Figma 디자인](https://www.figma.com/design/HK50rd640kTB1iIvAElPIe/?node-id=0-1) |
+| Figma 프로젝트 링크 | [최종 Figma 디자인](https://www.figma.com/design/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [프로토타입 실행](https://www.figma.com/proto/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) |
 | 작업 과정의 화면 흐름·Hotspot 캡처 | [세 화면과 연결선 원본 PNG](figma/화면흐름_Hotspot.png) |
 
 ## 최종 UI 시안
@@ -57,5 +57,5 @@
 |---|---|
 | 1. UI 디자인 이미지 3장 | [메인 · 홈](ui/화면1_메인.png) · [목록 · 여행 홈](ui/화면2_목록.png) · [상세 · 공산성 산책](ui/화면3_상세.png) |
 | 2. 작업 로그 1개 | 초안 이미지 세 장의 사용자 질문 전문, 디자인 명세 적용·배경·아이콘 수정 요청, 단계별 결과 차이. [작업로그.md](작업로그.md) |
-| 3. Figma 프로젝트 1개 | [최종 Figma 디자인](https://www.figma.com/design/HK50rd640kTB1iIvAElPIe/?node-id=0-1) · [제출 안내](결과물제출/README.md) |
+| 3. Figma 프로젝트 1개 | [최종 Figma 디자인](https://www.figma.com/design/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [프로토타입 실행](https://www.figma.com/proto/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [제출 안내](결과물제출/README.md) |
 | 4. 코랩 세션 리포트 1개 | 조별 세션에서 각자 만든 화면과 제작 방법을 비교한 뒤 `코랩세션리포트.md`로 추가합니다. |
