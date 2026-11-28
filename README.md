@@ -58,4 +58,4 @@
 | 1. UI 디자인 이미지 3장 | [메인 · 홈](ui/화면1_메인.png) · [목록 · 여행 홈](ui/화면2_목록.png) · [상세 · 공산성 산책](ui/화면3_상세.png) |
 | 2. 작업 로그 1개 | 초안 이미지 세 장의 사용자 질문 전문, 디자인 명세 적용·배경·아이콘 수정 요청, 단계별 결과 차이. [작업로그.md](작업로그.md) |
 | 3. Figma 프로젝트 1개 | [최종 Figma 디자인](https://www.figma.com/design/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [프로토타입 실행](https://www.figma.com/proto/L79jkVEj1gDi1gKLEOAZqL/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C--UI-UX-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=GuhTGTEQp0KYfFXX-1) · [제출 안내](결과물제출/README.md) |
-| 4. 코랩 세션 리포트 1개 | 조별 세션에서 각자 만든 화면과 제작 방법을 비교한 뒤 `코랩세션리포트.md`로 추가합니다. |
+| 4. 코랩 세션 리포트 1개 | [세미나 리포트 · 포그 김도영](%5B%EC%BD%94%EB%9E%A9%EC%84%B8%EC%85%98%EB%A6%AC%ED%8F%AC%ED%8A%B8_4-1%5D_%ED%8F%AC%EA%B7%B8_%EA%B9%80%EB%8F%84%EC%98%81.md) |
